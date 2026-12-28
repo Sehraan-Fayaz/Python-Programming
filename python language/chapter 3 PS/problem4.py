@@ -1,0 +1,2 @@
+a = "Hello, my name is Sehran. I am from Kashmir."
+print("Hello, \nMy name is Sehran. \nI am from Kashmir.\n\t Thanks for your attention.") # the \n is used to print in new line and \t is used to give tab space

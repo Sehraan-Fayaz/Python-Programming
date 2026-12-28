@@ -1,0 +1,35 @@
+# Take 7 fruits from user and store them in a list and print the list
+a = input("Enter fruit 1:")
+b = input("Enter fruit 2:")
+c = input("Enter fruit 3:")
+d = input("Enter fruit 4:")
+e = input("Enter fruit 5:")
+f = input("Enter fruit 6:")
+g = input("Enter fruit 7:")
+
+l1 = []
+l1.insert(0,a)
+l1.append(b)
+l1.append(c)
+l1.append(d)        
+l1.append(e)
+l1.append(f)
+print(l1)
+
+#method 2
+# l2 = []
+# f1 = input("Enter fruit 1:")
+# l2.append(f1)
+# f2 = input("Enter fruit 2:")
+# l2.append(f2)
+# f3 = input("Enter fruit 3:")
+# l2.append(f3)
+# f4 = input("Enter fruit 4:")
+# l2.append(f4)
+# f5 = input("Enter fruit 5:")
+# l2.append(f5)
+# f6 = input("Enter fruit 6:")
+# l2.append(f6)
+# f7 = input("Enter fruit 7:")
+# l2.append(f7)
+# print(l2)

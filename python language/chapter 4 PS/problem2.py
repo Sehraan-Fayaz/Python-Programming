@@ -1,0 +1,15 @@
+l1 = []
+a = input("enter marks of student 1:")
+l1.append(a)
+b = input("enter marks of student 2:")
+l1.append(b)
+c = input("enter marks of student 3:")
+l1.append(c)
+d = input("enter marks of student 4:")
+l1.append(d)
+e = input("enter marks of student 5:")
+l1.append(e)
+f = input("enter marks of student 6:")
+l1.append(f)
+
+print(sorted(l1))
